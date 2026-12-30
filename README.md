@@ -27,14 +27,31 @@ npm run build      # production build → dist/
 npm run preview    # serve the production build locally
 ```
 
-The Vite `base` is set to `/its-about-ken-/` in `vite.config.js` to match the GitHub Pages
-project URL. If the repo is renamed, update `base` there as well.
+The Vite `base` in `vite.config.js` is `/its-about-ken-/` to match the GitHub Pages project
+URL. On Vercel (`VERCEL=1` during builds) it automatically switches to `/`, so the same source
+deploys to both hosts. If the GitHub repo is renamed, update the base there as well.
 
 ## Deploying
 
-Deployment is automatic. Every push to `main` (or a manual run from the Actions tab) triggers
+### GitHub Pages (automatic)
+
+Every push to `main` (or a manual run from the Actions tab) triggers
 `.github/workflows/deploy.yml`, which installs dependencies, builds the site, and publishes
 `dist/` to GitHub Pages.
+
+### Vercel
+
+Import the GitHub repo and use the default Vite setup:
+
+| Setting | Value |
+| --- | --- |
+| Root Directory | `./` (repo root — leave empty/default) |
+| Framework Preset | Vite (auto-detected) |
+| Build Command | `npm run build` |
+| Output Directory | `dist` |
+| Install Command | `npm install` |
+
+Do not set `public` or `src` as the Root Directory. No environment variables are required.
 
 ## Editing content
 
