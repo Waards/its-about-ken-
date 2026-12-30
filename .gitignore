@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output (built in CI and deployed to GitHub Pages)
+dist/
+dist-ssr/
+
+# Local env, editor, and OS files
+.env
+.env.*
+!.env.example
+*.local
+.vite/
+.DS_Store
+Thumbs.db
+*.log
+
+# Original résumé source (the published copy lives at public/Kenaz_Torres_Resume.pdf)
+/Kenaz_Torres_Resume.pdf
