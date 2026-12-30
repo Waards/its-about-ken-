@@ -167,15 +167,26 @@ export default function Contact() {
                 </button>
               </div>
 
-              <div className="contact-row">
+              <a
+                className="contact-row contact-row--link"
+                href={profile.phoneHref}
+                target="_blank"
+                rel="noreferrer"
+              >
                 <span className="contact-row__icon">
                   <Phone size={18} strokeWidth={2} aria-hidden="true" />
                 </span>
                 <div className="contact-row__body">
-                  <small>Phone</small>
-                  <a href={profile.phoneHref}>{profile.phoneDisplay}</a>
+                  <small>WhatsApp</small>
+                  <span>{profile.phoneDisplay}</span>
                 </div>
-              </div>
+                <ArrowUpRight
+                  className="contact-row__go"
+                  size={18}
+                  strokeWidth={2.2}
+                  aria-hidden="true"
+                />
+              </a>
 
               <div className="contact-row">
                 <span className="contact-row__icon">
@@ -218,7 +229,7 @@ export default function Contact() {
                 </span>
                 <div className="contact-row__body">
                   <small>Résumé</small>
-                  <span>Kenaz_Torres_Resume.pdf</span>
+                  <span>{profile.resumeDownloadName}</span>
                 </div>
                 <ArrowUpRight
                   className="contact-row__go"

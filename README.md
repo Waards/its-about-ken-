@@ -46,7 +46,7 @@ All copy lives in `src/data/`:
 | `src/data/experience.js` | All 10 roles (dates, categories, bullet points) |
 | `src/data/cases.js` | The three case studies and their deliverables |
 
-To update the résumé PDF, replace `public/Kenaz_Torres_Resume.pdf`.
+To update the résumé PDF, replace `public/Resume.pdf`.
 
 ## Structure
 
@@ -60,6 +60,6 @@ src/
   styles/               one stylesheet per section + base tokens
 public/
   favicon.svg
-  Kenaz_Torres_Resume.pdf
+  Resume.pdf
 .github/workflows/      GitHub Pages deployment
 ```

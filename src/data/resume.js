@@ -2,15 +2,15 @@ export const profile = {
   name: 'Kenaz Jezer Torres',
   displayName: 'Kenaz Torres',
   email: 'sjosafatvillegas@gmail.com',
-  // The PDF text reads 093380438007 (12 digits). Kept as printed until Kenaz confirms it.
-  phoneDisplay: '0933 804 38007',
-  phoneHref: 'tel:093380438007',
+  // WhatsApp chat link (PH country code +63, leading 0 dropped).
+  phoneDisplay: '0938 043 8007',
+  phoneHref: 'https://wa.me/639380438007',
   location: 'Silang, Cavite, Philippines',
   github: 'https://github.com/Waards',
   website: 'https://worksken.vercel.app',
   // BASE_URL carries the deploy base path (`/` in dev, `/its-about-ken-/` on GitHub Pages).
-  resume: `${import.meta.env.BASE_URL}Kenaz_Torres_Resume.pdf`,
-  resumeDownloadName: 'Kenaz_Torres_Resume.pdf',
+  resume: `${import.meta.env.BASE_URL}Resume.pdf`,
+  resumeDownloadName: 'Resume.pdf',
   availability: 'Open to freelance & full-time',
   basedShort: 'Silang, Cavite · PH',
 }

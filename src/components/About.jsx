@@ -44,7 +44,7 @@ export default function About() {
                     <PixelAvatar size={44} />
                   </span>
                   <div className="player-card__id">
-                    <span className="player-card__name">KENAZ.TORRES</span>
+                    <span className="player-card__name">KENAZ</span>
                     <span className="player-card__sub">PLAYER CARD · EST. 2019</span>
                   </div>
                   <span className="player-card__xp">XP 5+</span>

@@ -12,9 +12,7 @@ export function Brand({ light = false, onClick, as = 'a', ...rest }) {
       <span className="brand__mark" aria-hidden="true">
         K
       </span>
-      <span className="brand__text">
-        kenaz<span>.torres</span>
-      </span>
+      <span className="brand__text">kenaz</span>
     </>
   )
 
